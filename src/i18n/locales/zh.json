@@ -1,0 +1,152 @@
+{
+  "lang": {
+    "switchTo": "EN",
+    "current": "中文"
+  },
+  "nav": {
+    "profile": "个人界面",
+    "experience": "工作经验",
+    "projects": "项目经验",
+    "education": "学习经验",
+    "awards": "荣誉奖项"
+  },
+  "sections": {
+    "profile": {
+      "label": "简介",
+      "title": "个人界面"
+    },
+    "experience": {
+      "label": "经历",
+      "title": "工作经验"
+    },
+    "projects": {
+      "label": "作品",
+      "title": "项目经验"
+    },
+    "education": {
+      "label": "学业",
+      "title": "学习经验"
+    },
+    "awards": {
+      "label": "荣誉",
+      "title": "荣誉奖项"
+    }
+  },
+  "profile": {
+    "name": "马悦",
+    "nameAlt": "Yue Ma",
+    "roles": "软件工程师 · AI 与数据应用",
+    "location": "Sparrstrasse 9, 13353 柏林，德国",
+    "summaryKeywords": [
+      "Python 开发",
+      "计算机科学与技术",
+      "数据科学",
+      "多模态 AI 模型测评",
+      "快速学习",
+      "干净易懂的代码",
+      "算法落地成软件"
+    ],
+    "keywordsTitle": "关键词",
+    "expertise": "专业技能",
+    "coreExpertiseLabel": "核心专长：",
+    "coreExpertise": "VLM AI 模型评测、计算机视觉算法、数据分析、Vibe Coding。",
+    "technicalSkillsLabel": "技术技能：",
+    "technicalSkills": "Python、机器学习、大语言模型与视觉语言模型、图像处理算法、MySQL、Git。",
+    "languagesTitle": "语言",
+    "languages": [
+      { "name": "中文", "level": "母语" },
+      { "name": "English", "level": "B2" },
+      { "name": "Deutsch", "level": "A1" }
+    ]
+  },
+  "experiences": {
+    "weilai": {
+      "role": "计算机视觉数据评估与策略专家",
+      "company": "西安未来小烈公司",
+      "location": "中国西安",
+      "period": "2025.06 — 2025.09",
+      "highlights": [
+        "核心业绩：负责针对行业领先视觉模型（如 DeepSeek、GPT、豆包）进行多任务评估及 GSB（Good: Same: Bad，好/同/差）对比分析，聚焦于 OCR（Optical Character Recognition，光学字符识别）、空间推理及幻觉检测等图像能力；在精准定位模型缺陷及推动评估标准优化方面实现了 90%+ 的准确率。",
+        "数据集构建（SFT / Supervised Fine-Tuning，监督微调/有监督微调）：构建了涵盖多学科（K12/高等教育、文化遗产）的高质量视觉测试集（提示词/问题设计），并生成了黄金标准参考答案（真值答案生成），建立了严格的评分基准（0-4 分级量表）。",
+        "边界案例分析与对齐：深入研究复杂的模型错误，包括系统意图偏差（如网页搜索路由分流问题）及语言对齐缺陷，积极推动模型「理想状态」评判标准的动态迭代。"
+      ]
+    },
+    "zhongjia": {
+      "role": "算法方案架构专家",
+      "company": "中佳知识产权集团西安分公司",
+      "location": "中国西安",
+      "period": "2025.02 — 2025.05",
+      "highlights": [
+        "算法创新与蓝图设计：每月独立设计并架构 4 个以上具有自主知识产权的 CV（Computer Vision，计算机视觉）及机器学习框架，为企业客户的研发团队提供详尽的架构蓝图和算法工作流，以实现下游代码的无缝落地与工程化实施。",
+        "多模态融合与闭环建模：设计顶层系统架构，将传统视觉算法（如自适应分割、频域分析）与多模态传感器融合（红外热成像、深度信息、遥测数据）及闭环控制逻辑（如视觉引导的 PID / Proportional-Integral-Derivative，比例-积分-微分控制器模型）进行深度整合。"
+      ]
+    },
+    "yanchang": {
+      "role": "技术支持实习生",
+      "company": "延长县教育技术中心",
+      "location": "中国延安",
+      "period": "2024.08 — 2025.02",
+      "highlights": [
+        "日常巡检与文档编写：负责系统日常巡检与基础设施审计，确保平台稳定性；撰写用户指南及技术文档，推动故障排查流程的标准规范化。",
+        "跨实体协调与事件管理：作为学校与中心之间的核心技术联络人，负责协调各类支持需求，确保故障精准记录，并对复杂问题进行及时跟进与向上升级。"
+      ]
+    }
+  },
+  "projects": {
+    "play": "试玩",
+    "forest-adventure": {
+      "title": "森林冒险",
+      "category": "游戏开发 · Godot",
+      "description": "一款 2D 像素风森林冒险小游戏：操控小狐狸穿行密林，躲避绿色史莱姆敌人并刷新分数。使用 Godot 开发并导出为 Web 版。",
+      "tags": ["Godot", "2D", "像素风", "Web 导出"]
+    }
+  },
+  "education": {
+    "xu-master": {
+      "degree": "数据科学 硕士",
+      "school": "XU 指数应用科学大学",
+      "location": "德国",
+      "note": "在读（预计 2027 年 10 月毕业）· 可立即全职"
+    },
+    "buct-bachelor": {
+      "degree": "计算机科学与技术 学士",
+      "school": "北京化工大学",
+      "location": "北京，中国"
+    }
+  },
+  "awards": {
+    "degreeLevel": "本科",
+    "download": "下载",
+    "close": "关闭",
+    "speech-2023": {
+      "title": "「笃定信心，勇毅前行」心理成长主题演讲比赛 优秀奖",
+      "issuer": "共青团北京化工大学材料科学与工程学院委员会",
+      "term": "大三下学期"
+    },
+    "national-c-2022": {
+      "title": "第三届全国高校计算机能力挑战赛 C语言程序设计决赛 二等奖",
+      "issuer": "全国高等学校计算机教育研究会、全国高校计算机能力挑战赛组委会",
+      "term": "大二上学期",
+      "url": "http://2021.ncccu.org.cn/"
+    },
+    "openvino-2021": {
+      "title": "「北京化工大学 & Intel® OpenVINO™ AI 视觉应用项目实战营」结业证书",
+      "issuer": "Intel、CSTA-IAS、百科荣创",
+      "term": "大二上学期"
+    },
+    "programming-team-2021": {
+      "title": "第十五届北京化工大学程序设计竞赛校赛 团队三等奖",
+      "issuer": "北京化工大学教务处",
+      "term": "大一下学期"
+    },
+    "mental-health-2021": {
+      "title": "信息科学与技术学院「525」心理健康节「认识心自我」活动 一等奖",
+      "issuer": "北京化工大学信息科学与技术学院",
+      "term": "大一下学期",
+      "url": "https://xinli.buct.edu.cn/2021/0506/c2848a151210/page.htm"
+    }
+  },
+  "footer": {
+    "copyright": "© {{year}} 马悦"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "lang": {
+    "switchTo": "中文",
+    "current": "EN"
+  },
+  "nav": {
+    "profile": "Profile",
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education",
+    "awards": "Honors & Awards"
+  },
+  "sections": {
+    "profile": {
+      "label": "Profile",
+      "title": "Profile"
+    },
+    "experience": {
+      "label": "Experience",
+      "title": "Experience"
+    },
+    "projects": {
+      "label": "Projects",
+      "title": "Projects"
+    },
+    "education": {
+      "label": "Education",
+      "title": "Education"
+    },
+    "awards": {
+      "label": "Honors",
+      "title": "Honors & Awards"
+    }
+  },
+  "profile": {
+    "name": "Yue Ma",
+    "nameAlt": "马悦",
+    "roles": "Software Engineer · AI & Data Applications",
+    "location": "Sparrstrasse 9, 13353 Berlin, Germany",
+    "summaryKeywords": [
+      "Python Development",
+      "Computer Science & Technology",
+      "Data Science",
+      "Multimodal AI Model Evaluation",
+      "Fast Learning",
+      "Clean, Readable Code",
+      "Algorithms into Real-World Software"
+    ],
+    "keywordsTitle": "Keywords",
+    "expertise": "Expertise",
+    "coreExpertiseLabel": "Core Expertise:",
+    "coreExpertise": "VLM AI Model Evaluation, Computer Vision Algorithms, Data Analysis, Vibe Coding.",
+    "technicalSkillsLabel": "Technical Skills:",
+    "technicalSkills": "Python, Machine Learning, LLMs & VLMs, Image Processing Algorithms, MySQL, Git.",
+    "languagesTitle": "Languages",
+    "languages": [
+      { "name": "Chinese", "level": "Native" },
+      { "name": "English", "level": "B2" },
+      { "name": "German", "level": "A1" }
+    ]
+  },
+  "experiences": {
+    "weilai": {
+      "role": "Computer Vision Data Evaluation & Strategy Specialist",
+      "company": "Xi'an Weilai Xiaolie Company",
+      "location": "Xi'an, China",
+      "period": "2025-06 — 2025-09",
+      "highlights": [
+        "Core Achievement: Conducted multi-task evaluation and GSB (Good: Same: Bad) comparative analysis for leading vision models (e.g., DeepSeek, GPT, Doubao), specializing in image-based capabilities such as OCR, spatial reasoning, and hallucination detection; achieved 90%+ accuracy in pinpointing model flaws and driving evaluation standard optimizations.",
+        "Dataset Construction (SFT): Formulated high-quality visual test cases (Question Formulation) and generated gold-standard references (Answer Generation) across diverse disciplines (K12/Higher Education, cultural heritage), establishing rigorous scoring benchmarks (0-4 grading scale).",
+        "Edge-Case Analysis & Alignment: Investigated complex model errors including system intent discrepancies (web search routing) and linguistic alignment issues, proactively contributing to the dynamic iteration of model \"ideal-state\" criteria."
+      ]
+    },
+    "zhongjia": {
+      "role": "Algorithmic Solution Architect Specialist",
+      "company": "Xi'an Branch of Zhongjia Intellectual Property Group",
+      "location": "Xi'an, China",
+      "period": "2025-02 — 2025-05",
+      "highlights": [
+        "Algorithmic Innovation & Blueprinting: Independently designed and architected 4+ proprietary computer vision (CV) and machine learning frameworks per month, delivering comprehensive architectural blueprints and algorithmic workflows to corporate client R&D teams for seamless downstream code implementation.",
+        "Multi-Modal Fusion & Closed-Loop Modeling: Engineered top-level system architectures integrating traditional CV algorithms (e.g., adaptive segmentation, frequency-domain analysis) with multi-modal sensor fusion (thermal, depth, telemetry) and closed-loop control logics (e.g., vision-guided PID models)."
+      ]
+    },
+    "yanchang": {
+      "role": "Technical Support Intern",
+      "company": "Yanchang County Educational Technology Center",
+      "location": "Yanchang, China",
+      "period": "2024-08 — 2025-02",
+      "highlights": [
+        "Routine Inspection & Documentation: Conducted daily system checks and infrastructure audits to ensure platform stability, while authoring user guides and technical documentation to standardize troubleshooting procedures.",
+        "Cross-Entity Coordination & Incident Management: Acted as the primary technical liaison between schools and the center to coordinate support requests, ensuring accurate logging and timely escalation of complex faults to management."
+      ]
+    }
+  },
+  "projects": {
+    "play": "Play",
+    "forest-adventure": {
+      "title": "Forest Adventure",
+      "category": "Game Dev · Godot",
+      "description": "A 2D pixel-art forest adventure: play as a fox moving through the woods, dodge green slime enemies, and chase a higher score. Built with Godot and exported for the web.",
+      "tags": ["Godot", "2D", "Pixel Art", "Web Export"]
+    }
+  },
+  "education": {
+    "xu-master": {
+      "degree": "Master, Data Science",
+      "school": "XU Exponential University of Applied Sciences",
+      "location": "Germany",
+      "note": "In progress (expected graduation: Oct 2027) · Available for full-time immediately"
+    },
+    "buct-bachelor": {
+      "degree": "Bachelor, Computer Science and Technology",
+      "school": "Beijing University of Chemical Technology",
+      "location": "Beijing, China"
+    }
+  },
+  "awards": {
+    "degreeLevel": "Undergraduate",
+    "download": "Download",
+    "close": "Close",
+    "speech-2023": {
+      "title": "Excellence Award, Thematic Speech Contest \"Stay Confident & Forge Ahead\" for Mental Growth",
+      "issuer": "Communist Youth League Committee, College of Materials Science and Engineering, Beijing University of Chemical Technology",
+      "term": "Year 3, Semester 2"
+    },
+    "national-c-2022": {
+      "title": "Second Prize, C Language Programming Final, 3rd National University Computer Ability Challenge",
+      "issuer": "China Association of Computer Education in Universities, Organizing Committee of National University Computer Ability Challenge",
+      "term": "Year 2, Semester 1",
+      "url": "https://www.ncccu.org.cn/"
+    },
+    "openvino-2021": {
+      "title": "Completion Certificate, BUCT & Intel® OpenVINO™ AI Vision Application Practical Camp",
+      "issuer": "Intel, CSTA-IAS, Baike Rongchuang",
+      "term": "Year 2, Semester 1"
+    },
+    "programming-team-2021": {
+      "title": "Third Prize (Team), 15th BUCT Intercollegiate Programming Contest",
+      "issuer": "Academic Affairs Office, Beijing University of Chemical Technology",
+      "term": "Year 1, Semester 2"
+    },
+    "mental-health-2021": {
+      "title": "First Prize, \"Know Yourself\" Activity, BUCT 525 Mental Health Festival",
+      "issuer": "College of Information Science and Technology, Beijing University of Chemical Technology",
+      "term": "Year 1, Semester 2",
+      "url": "https://xinli.buct.edu.cn/2021/0506/c2848a151210/page.htm"
+    }
+  },
+  "footer": {
+    "copyright": "© {{year}} Yue Ma"
+  }
+}

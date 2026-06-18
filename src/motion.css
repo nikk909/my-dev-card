@@ -1,0 +1,46 @@
+.motion-curtain {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: #f7f7f8;
+  pointer-events: none;
+  transform: scaleY(1);
+  transform-origin: 50% 0%;
+  will-change: transform;
+}
+
+.motion-title__clip,
+.motion-line__clip,
+.motion-media__clip {
+  display: block;
+  overflow: hidden;
+}
+
+.motion-title__text,
+.motion-line__text {
+  display: block;
+  will-change: transform, opacity;
+}
+
+.motion-media__clip {
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.project-media-glow-wrap .motion-media,
+.project-media-glow-wrap .motion-media__clip {
+  width: 220px;
+}
+
+.project-media-glow-wrap .project-media-image {
+  width: 220px;
+  height: auto;
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-curtain {
+    display: none !important;
+  }
+}
