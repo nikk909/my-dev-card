@@ -11,4 +11,4 @@ p{font-size:17px;margin-bottom:22px}
 [data-l=zh]{display:none}html[lang^=zh] [data-l=zh]{display:revert}html[lang^=zh] [data-l=en]{display:none}
 @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){main{animation:none}}
-figure{margin:36px 0}figure img{display:block;width:100%;height:auto;border-radius:12px}figcaption{margin-top:10px;font-size:14px;color:#6e6e73}
+figure{margin:36px 0}figure img{display:block;width:100%;height:auto;border-radius:12px}figcaption{margin-top:12px;text-align:center;line-height:1.5;font-size:14px;color:#6e6e73}
