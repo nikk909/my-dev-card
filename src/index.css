@@ -973,6 +973,12 @@ ul {
   background: var(--bg-subtle);
 }
 
+.site-footer-blog {
+  margin-left: 16px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .site-footer {
   padding-top: 48px;
   border-top: 1px solid var(--border);

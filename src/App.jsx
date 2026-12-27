@@ -89,6 +89,9 @@ function App() {
             <Awards />
             <footer className="site-footer">
               <span>{t('footer.copyright', { year: new Date().getFullYear() })}</span>
+              <a className="site-footer-blog" href={`${import.meta.env.BASE_URL}blog/index.html`}>
+                {t('nav.blog')}
+              </a>
             </footer>
           </main>
         </SiteMotion>

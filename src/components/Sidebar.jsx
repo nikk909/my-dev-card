@@ -22,6 +22,9 @@ export default function Sidebar({ activeSection, onNavigate }) {
                 {t(`nav.${id}`)}
               </button>
             ))}
+            <a className="nav-link" href={`${import.meta.env.BASE_URL}blog/index.html`}>
+              {t('nav.blog')}
+            </a>
           </nav>
 
           <div className="sidebar-contact">
